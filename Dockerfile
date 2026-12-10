@@ -4,7 +4,7 @@
 ARG UPSTREAM_REPO=https://github.com/ReceitaFederal/calculadora-rtc-gerador-danfse.git
 ARG UPSTREAM_REF=8d79e6b2f7fad6375340afcb51c85ed370c64a14
 
-FROM --platform=$BUILDPLATFORM golang:1.27.3 AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.4 AS build
 ARG UPSTREAM_REPO
 ARG UPSTREAM_REF
 ARG TARGETOS=linux
